@@ -5,7 +5,7 @@ The preview is just the static site in the web folder. No build step, no env var
 1. Open vercel.com/dashboard and sign in.
 2. Click Add New, then Project.
 3. Pick Import Git Repository and choose hqmdtbmw/snipadoo.
-4. Set Root Directory to web.
+4. Leave Root Directory blank. The vercel.json in the repo sends every path to the web folder. Setting it to web also works.
 5. Set Framework Preset to Other.
 6. Leave Build Command empty and Output Directory as it is.
 7. Click Deploy.
